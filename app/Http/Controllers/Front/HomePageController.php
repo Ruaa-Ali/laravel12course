@@ -34,4 +34,14 @@ class HomePageController extends Controller
 
         return 'added';
     }
+
+    public function index()
+    {
+        return view('page1');
+    }
+
+    public function index2()
+    {
+        return view('page2');
+    }
 }
